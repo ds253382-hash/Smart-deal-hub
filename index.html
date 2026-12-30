@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover useful gadgets, home essentials and everyday product picks.">
+<title>SmartDeal Hub | Useful Finds & Product Picks</title>
+<style>
+:root{--ink:#172033;--muted:#657086;--brand:#176b58;--brand2:#e8f4ef;--line:#e6eaf0;--bg:#f7f9fc;--white:#fff;--accent:#ffb84d}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+a{color:inherit;text-decoration:none}.top{background:#102b27;color:#fff;text-align:center;padding:8px 14px;font-size:12px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{max-width:1120px;margin:auto;padding:15px 20px;display:flex;align-items:center;gap:24px}
+.logo{font-size:21px;font-weight:850;letter-spacing:-.7px;white-space:nowrap}.logo span{color:var(--brand)}
+nav{display:flex;gap:18px;margin-left:auto;font-size:14px;color:#536075}nav a:hover{color:var(--brand)}
+.search{border:1px solid var(--line);border-radius:999px;padding:10px 14px;width:220px;font-size:14px;outline:none}
+main{max-width:1120px;margin:auto;padding:30px 20px 60px}
+.hero{background:linear-gradient(120deg,#123d34,#237b65);color:white;border-radius:24px;padding:42px;display:grid;grid-template-columns:1.3fr .7fr;gap:24px;align-items:center;overflow:hidden}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.8px;color:#bce8d8;font-weight:700}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-1.8px;margin:12px 0}
+.hero p{color:#d9eee7;max-width:510px;margin:0 0 22px}
+.cta{display:inline-block;background:#fff;color:#174c40;padding:12px 18px;border-radius:999px;font-weight:750;font-size:14px}
+.hero-art{font-size:100px;text-align:center;filter:drop-shadow(0 15px 20px #09251d66)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:34px 0 16px}
+h2{font-size:24px;letter-spacing:-.6px;margin:0}.sub{color:var(--muted);font-size:13px;margin-top:4px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.category{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;display:flex;align-items:center;gap:12px;font-weight:700;font-size:14px}
+.category b{font-size:24px}.category:hover{border-color:#9bcdbb;transform:translateY(-2px)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.product{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.product-art{height:160px;background:linear-gradient(145deg,#eef4f2,#f5f7fb);display:grid;place-items:center;font-size:66px}
+.product-body{padding:17px;display:flex;flex-direction:column;flex:1}
+.tag{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--brand);font-weight:800}
+.product h3{font-size:17px;margin:7px 0 5px}.product p{font-size:13px;color:var(--muted);margin:0 0 16px}
+.btn{display:block;text-align:center;margin-top:auto;background:var(--brand);color:white;padding:11px 14px;border-radius:10px;font-size:13px;font-weight:750}
+.btn:hover{background:#105342}.note{font-size:12px;color:var(--muted);margin-top:8px}
+.info{margin-top:34px;padding:22px;border:1px solid #cfe5dc;background:var(--brand2);border-radius:16px;font-size:13px;color:#31594d}
+footer{background:#102b27;color:#d5e5df;padding:28px 20px;text-align:center;font-size:12px}
+footer a{text-decoration:underline}
+@media(max-width:760px){.nav{flex-wrap:wrap;gap:12px}.search{order:3;width:100%}nav{margin-left:0;gap:12px;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding:30px}.hero-art{display:none}.categories{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){main{padding:20px 14px 42px}.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.category{padding:13px}}
+</style>
+</head>
+<body>
+<div class="top">Thoughtful product picks for everyday life · India</div>
+<header><div class="nav">
+  <a class="logo" href="#">SmartDeal<span>Hub</span></a>
+  <nav><a href="#categories">Categories</a><a href="#picks">Top picks</a><a href="#about">About</a></nav>
+  <input class="search" id="search" type="search" placeholder="Search product picks..." aria-label="Search product picks">
+</div></header>
+<main>
+<section class="hero">
+ <div><div class="eyebrow">Find your next useful thing</div><h1>Good finds.<br>Smarter choices.</h1>
+ <p>Explore handy gadgets, home essentials and everyday favourites. Compare features and choose what works for you.</p>
+ <a class="cta" href="#picks">Explore product picks →</a></div>
+ <div class="hero-art" aria-hidden="true">🛍️</div>
+</section>
+<div class="section-head" id="categories"><div><h2>Browse categories</h2><div class="sub">Start with what you’re looking for.</div></div></div>
+<div class="categories">
+ <a class="category" href="#picks" data-filter="Electronics"><b>🎧</b> Electronics</a>
+ <a class="category" href="#picks" data-filter="Home"><b>🏡</b> Home essentials</a>
+ <a class="category" href="#picks" data-filter="Accessories"><b>⌚</b> Accessories</a>
+ <a class="category" href="#picks" data-filter="Study"><b>📚</b> Study & desk</a>
+</div>
+<div class="section-head" id="picks"><div><h2>Featured product picks</h2><div class="sub">Sample listings — replace these with products you have reviewed.</div></div></div>
+<div class="grid" id="products">
+ <article class="product" data-name="Wireless headphones" data-category="Electronics"><div class="product-art">🎧</div><div class="product-body"><div class="tag">Electronics</div><h3>Wireless headphones</h3><p>For music, calls and focused study sessions. Add your own researched product details here.</p><a class="btn affiliate" href="#" target="_blank" rel="nofollow sponsored noopener">View on Amazon ↗</a><div class="note">Add your approved affiliate link.</div></div></article>
+ <article class="product" data-name="Desk lamp" data-category="Study"><div class="product-art">💡</div><div class="product-body"><div class="tag">Study & desk</div><h3>Adjustable desk lamp</h3><p>A practical desk-lighting idea. Include verified features and current details before publishing.</p><a class="btn affiliate" href="#" target="_blank" rel="nofollow sponsored noopener">View on Amazon ↗</a><div class="note">Add your approved affiliate link.</div></div></article>
+ <article class="product" data-name="Storage organiser" data-category="Home"><div class="product-art">🧺</div><div class="product-body"><div class="tag">Home essentials</div><h3>Storage organiser</h3><p>A simple way to organise everyday items. Add dimensions and material after checking the listing.</p><a class="btn affiliate" href="#" target="_blank" rel="nofollow sponsored noopener">View on Amazon ↗</a><div class="note">Add your approved affiliate link.</div></div></article>
+ <article class="product" data-name="Phone stand" data-category="Accessories"><div class="product-art">📱</div><div class="product-body"><div class="tag">Accessories</div><h3>Adjustable phone stand</h3><p>Useful for video calls and hands-free viewing. Describe only features you have verified.</p><a class="btn affiliate" href="#" target="_blank" rel="nofollow sponsored noopener">View on Amazon ↗</a><div class="note">Add your approved affiliate link.</div></div></article>
+ <article class="product" data-name="Water bottle" data-category="Accessories"><div class="product-art">🚰</div><div class="product-body"><div class="tag">Accessories</div><h3>Reusable water bottle</h3><p>An everyday carry idea. Check capacity, material and care instructions before recommending.</p><a class="btn affiliate" href="#" target="_blank" rel="nofollow sponsored noopener">View on Amazon ↗</a><div class="note">Add your approved affiliate link.</div></div></article>
+ <article class="product" data-name="Keyboard" data-category="Electronics"><div class="product-art">⌨️</div><div class="product-body"><div class="tag">Electronics</div><h3>Compact keyboard</h3><p>A desk setup option. Add compatibility and layout information from the seller listing.</p><a class="btn affiliate" href="#" target="_blank" rel="nofollow sponsored noopener">View on Amazon ↗</a><div class="note">Add your approved affiliate link.</div></div></article>
+</div>
+<section class="info" id="about"><strong>Affiliate disclosure:</strong> SmartDeal Hub may earn a commission from qualifying purchases made through affiliate links, at no additional cost to the buyer. Product details and prices can change; always check the retailer’s current listing. This demo uses placeholder links and is not affiliated with or endorsed by Amazon.</section>
+</main>
+<footer>© 2026 SmartDeal Hub · Independent product-discovery demo<br><br><a href="#about">Affiliate disclosure</a> · Product information should be checked before publishing.</footer>
+<script>
+const search=document.getElementById('search');
+const cards=[...document.querySelectorAll('.product')];
+search.addEventListener('input',()=>{const q=search.value.toLowerCase().trim();cards.forEach(card=>{card.style.display=card.innerText.toLowerCase().includes(q)?'flex':'none';});});
+document.querySelectorAll('[data-filter]').forEach(link=>link.addEventListener('click',()=>{const c=link.dataset.filter;cards.forEach(card=>card.style.display=card.dataset.category===c?'flex':'none');search.value='';}));
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SmartDeal Hub helps you discover products and compare offers across shopping stores.">
+<title>SmartDeal Hub | Find it. Compare it. Save more.</title>
+<style>
+:root{--blue:#2457e6;--navy:#14234a;--ink:#182238;--muted:#667085;--bg:#f5f7fb;--line:#e7eaf1;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Arial,sans-serif}
+a{color:inherit;text-decoration:none}.top{background:#111c36;color:#e7edff;text-align:center;padding:8px;font-size:12px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:4}.nav{max-width:1100px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:22px;font-weight:800;letter-spacing:-.8px}.logo span{color:var(--blue)}nav{display:flex;gap:20px;color:#475467;font-size:14px}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}.hero{margin:28px auto 22px}.hero-inner{border-radius:22px;padding:42px;background:linear-gradient(120deg,#14234a,#2457e6);color:#fff}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:#d4deff;font-weight:bold}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.1;max-width:650px;margin:12px 0}.hero p{color:#e0e8ff;max-width:580px;margin:0 0 22px}
+.btn{display:inline-block;border:0;border-radius:10px;background:var(--blue);color:#fff;padding:11px 16px;font-weight:700;cursor:pointer}.btn.light{background:#fff;color:#183eae}
+.section{margin:30px 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}h2{font-size:24px;margin:0}.muted{color:var(--muted);font-size:13px;margin:4px 0 0}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}input,select{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;font-size:14px}input{flex:1;min-width:190px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px}.pill{border:1px solid var(--line);background:#fff;padding:8px 13px;border-radius:99px;font-size:12px;cursor:pointer}.pill.active{background:#eaf0ff;color:#173fae;border-color:#b9caff;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden}.art{height:125px;display:grid;place-items:center;background:linear-gradient(135deg,#edf2ff,#f8fafc);font-size:48px}
+.body{padding:15px}.tag{font-size:10px;color:var(--blue);font-weight:bold;text-transform:uppercase;letter-spacing:1px}.body h3{font-size:17px;margin:6px 0}.body p{font-size:13px;color:var(--muted);margin:0 0 12px}
+.compare{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}.store{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;font-size:13px}.store strong{font-size:12px}.placeholder{color:#7b8495;font-size:12px}.store a{color:var(--blue);font-weight:bold}
+.notice{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;color:var(--muted);font-size:12px;margin:22px 0}
+footer{background:#111c36;color:#d0d5dd;text-align:center;padding:25px 15px;font-size:12px}
+@media(max-width:760px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.hero-inner{padding:30px 23px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.art{height:110px}.heading{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="top">SMART FINDS • MULTI-STORE DISCOVERY • CLEAR PRODUCT PICKS</div>
+<header><div class="nav"><a class="logo" href="#">SmartDeal<span> Hub</span></a><nav><a href="#products">Products</a><a href="#stores">Stores</a><a href="#about">About</a></nav></div></header>
+<section class="wrap hero"><div class="hero-inner"><div class="eyebrow">Welcome to SmartDeal Hub</div><h1>Find it. Compare it. Save more.</h1><p>Discover useful products and explore offers from different shopping stores in one place. Always check the seller's final price and product details before ordering.</p><a class="btn light" href="#products">Explore products →</a></div></section>
+<main class="wrap">
+<section class="section" id="products">
+<div class="heading"><div><h2>Explore product picks</h2><p class="muted">Sample listings to show how your multi-store comparison will look.</p></div></div>
+<div class="toolbar"><input id="search" type="search" placeholder="Search products..." aria-label="Search products"><select id="category" aria-label="Filter category"><option value="all">All categories</option><option>Electronics</option><option>Gadgets</option><option>Home</option></select></div>
+<div class="pills"><button class="pill active" data-filter="all">All</button><button class="pill" data-filter="Electronics">Electronics</button><button class="pill" data-filter="Gadgets">Gadgets</button><button class="pill" data-filter="Home">Home</button></div>
+<div class="grid" id="cards">
+<article class="card" data-cat="Electronics" data-name="wireless earbuds headphones"><div class="art">🎧</div><div class="body"><span class="tag">Electronics</span><h3>Wireless Earbuds</h3><p>Everyday audio pick. Add verified specifications and a real product image.</p><div class="compare"><strong>Compare stores</strong><div class="store"><strong>Amazon India</strong><span class="placeholder">Add price + affiliate link</span></div><div class="store"><strong>Flipkart</strong><span class="placeholder">Add price + affiliate link</span></div><div class="store"><strong>Myntra</strong><span class="placeholder">Not listed / check store</span></div></div></div></article>
+<article class="card" data-cat="Gadgets" data-name="smart watch wearable"><div class="art">⌚</div><div class="body"><span class="tag">Gadgets</span><h3>Smart Watch</h3><p>Wearable tech pick. Confirm compatibility and features before publishing.</p><div class="compare"><strong>Compare stores</strong><div class="store"><strong>Amazon India</strong><span class="placeholder">Add price + affiliate link</span></div><div class="store"><strong>Flipkart</strong><span class="placeholder">Add price + affiliate link</span></div><div class="store"><strong>Myntra</strong><span class="placeholder">Add price + affiliate link</span></div></div></div></article>
+<article class="card" data-cat="Home" data-name="desk lamp led home"><div class="art">💡</div><div class="body"><span class="tag">Home</span><h3>LED Desk Lamp</h3><p>Study-space accessory. Add accurate details, seller and current price.</p><div class="compare"><strong>Compare stores</strong><div class="store"><strong>Amazon India</strong><span class="placeholder">Add price + affiliate link</span></div><div class="store"><strong>Flipkart</strong><span class="placeholder">Add price + affiliate link</span></div><div class="store"><strong>Myntra</strong><span class="placeholder">Not listed / check store</span></div></div></div></article>
+</div>
+</section>
+<section class="section" id="stores"><h2>Stores we plan to feature</h2><p class="muted">Add your approved affiliate links after joining each program through an eligible account holder.</p><div class="pills"><span class="pill">Amazon India</span><span class="pill">Flipkart</span><span class="pill">Myntra</span><span class="pill">More stores later</span></div></section>
+<section class="section" id="about"><h2>About SmartDeal Hub</h2><p class="muted">We help visitors discover products and compare available offers. Product availability, prices, delivery charges and seller terms can change.</p></section>
+<div class="notice"><strong>Affiliate disclosure:</strong> SmartDeal Hub may earn a commission from qualifying purchases made through affiliate links, at no extra cost to the buyer. The prices and store links on this demo are placeholders, not live offers. Replace them with accurate information and approved tracking links before publishing.</div>
+</main>
+<footer><strong>SmartDeal Hub</strong><br>Find it. Compare it. Save more.<br>© <span id="year"></span> SmartDeal Hub</footer>
+<script>
+const search=document.querySelector('#search'),category=document.querySelector('#category'),cards=[...document.querySelectorAll('.card')],pills=[...document.querySelectorAll('.pill[data-filter]')];
+function applyFilter(v){category.value=v;pills.forEach(p=>p.classList.toggle('active',p.dataset.filter===v));let q=search.value.toLowerCase().trim();cards.forEach(c=>{let ok=(v==='all'||c.dataset.cat===v)&&((c.dataset.name+' '+c.innerText).toLowerCase().includes(q));c.style.display=ok?'':'none'})}
+search.addEventListener('input',()=>applyFilter(category.value));category.addEventListener('change',()=>applyFilter(category.value));pills.forEach(p=>p.addEventListener('click',()=>applyFilter(p.dataset.filter)));document.querySelector('#year').textContent=new Date().getFullYear();
+</script>
+</body></html>
